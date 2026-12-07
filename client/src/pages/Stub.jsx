@@ -1,0 +1,1 @@
+export default function Stub({ title }) { return <main className="pt-28 px-5 max-w-3xl mx-auto"><h1 className="h-display text-5xl">{title}</h1><p className="mt-4">Coming in an upcoming step.</p></main>; }

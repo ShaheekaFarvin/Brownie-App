@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { @apply bg-cream text-choc font-sans antialiased overflow-x-hidden; }
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 min-h-[48px] text-sm font-semibold tracking-wide uppercase transition-all duration-300; }
+  .btn-primary { @apply bg-choc text-cream hover:bg-caramel; }
+  .btn-ghost { @apply border border-choc text-choc hover:bg-choc hover:text-cream; }
+  .h-display { @apply font-display font-black leading-[0.95] tracking-tight; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
